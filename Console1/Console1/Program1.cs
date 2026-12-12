@@ -8,12 +8,22 @@
 
             Console.WriteLine("how are you ? ");
 <<<<<<< HEAD
+<<<<<<< HEAD
 
             Console.WriteLine();
 
 =======
             Console.WriteLine("im fine thenk you");
             Console.WriteLine("your welcom :) ");
+>>>>>>> ma/branch1
+=======
+
+            Console.WriteLine("im fine thenk you");
+            
+            Console.WriteLine("your wellcom :) ");
+
+            Console.WriteLine();
+
 >>>>>>> ma/branch1
         }
     }
