@@ -1,10 +1,12 @@
 ﻿namespace Console1
 {
-    internal class Program
+    internal class Program1
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello Mohammed amine!");
+            Console.WriteLine("hi Mohammed amine!");
+            Console.WriteLine("how are you ? ");
+            Console.WriteLine();
 
         }
     }
