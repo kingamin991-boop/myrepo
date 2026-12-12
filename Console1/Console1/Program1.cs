@@ -6,7 +6,7 @@
         {
             Console.WriteLine("hi Mohammed amine!");
             Console.WriteLine("how are you ? ");
-
+            Console.WriteLine();
         }
     }
 }
